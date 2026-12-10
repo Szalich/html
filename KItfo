@@ -9,6 +9,7 @@
 <body>
 <main>
 <h1>KITFO</h1>
+<section>
   <p><a href="ssss">kitfo</a> is choosen by many people</p>
   <p>see <a href="dddd">kitfo </a>
   </p>
@@ -17,6 +18,8 @@
   <img src="hjvmnb" alt=" this image is the image of jimma kitfo"/>
   </a>
 <figcaption>delicious rawmeat</figcaption>
+</figure>
+</section>
 <section>
   <h2>Ingredients</h2>
   <ul>
